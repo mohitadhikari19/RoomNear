@@ -63,8 +63,8 @@ function AISearch() {
   return (
     <>
       <h1>AI Room Search</h1>
-      <input placeholder="Hindi ya English mein likho..." value={query} onChange={(e) => setQuery(e.target.value)} />
-      <p>AI search abhi connect nahi hai. Ye sample results hain:</p>
+      <input placeholder="search" value={query} onChange={(e) => setQuery(e.target.value)} />
+      <p> AI search is not connected yet</p>
       <div className="grid">
         {rooms.slice(0, 2).map((r) => <RoomCard key={r.id} room={r} />)}
       </div>
